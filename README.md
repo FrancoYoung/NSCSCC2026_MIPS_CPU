@@ -1,0 +1,2 @@
+# NSCSCC2026_MIPS_CPU
+2026龙芯杯个人赛mips赛道作品
