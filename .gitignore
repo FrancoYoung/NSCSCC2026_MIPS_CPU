@@ -23,3 +23,5 @@ thinpad_top.runs/
 thinpad_top.sim/sim_1/behav/xsim/
 __pycache__/
 *.pyc
+luogu_mips_solutions/tools/_deps/
+luogu_mips_solutions/build/

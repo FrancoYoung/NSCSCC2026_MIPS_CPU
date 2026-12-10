@@ -39,7 +39,8 @@
 │   ├── flow/                      # Vivado 工程创建、综合实现、时序检查与 bitstream 脚本
 │   └── simulation/                # 仿真顶层与 SRAM / Flash / CPLD 仿真模型
 ├── asm/                           # 决赛裸机 MIPS 汇编入口与 Makefile
-└── myasm/                         # MIPS 汇编练习程序与基础算法模板
+├── myasm/                         # MIPS 汇编练习程序与基础算法模板
+└── luogu_mips_solutions/          # 洛谷基础篇 MIPS32 UART 汇编题解与仿真测试脚本
 ```
 
 ## 快速构建
